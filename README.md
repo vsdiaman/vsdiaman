@@ -1,16 +1,10 @@
-# Olá, eu sou Vitor Diamantino 👋
+# Hi, I'm Vitor Diamantino 👋
 
-Desenvolvedor Full Stack com experiência em aplicações web, mobile e backend.
-
-Atuo principalmente com **React Native, React, TypeScript, Node.js, Express, Firebase e APIs REST**.
-
-Atualmente trabalho em aplicações em produção, contribuindo com novas funcionalidades, correções de bugs, integrações, releases, pull requests, testes e melhoria contínua de código.
-
-Parte da minha produção recente está em repositórios privados corporativos, mas mantenho projetos públicos para demonstrar organização, arquitetura e evolução técnica.
+Full Stack Developer experienced in web, mobile, and backend applications.
 
 ---
 
-## Stack principal
+## Main Stack
 
 <div>
   <img align="center" alt="TypeScript" height="32" width="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
@@ -26,18 +20,18 @@ Parte da minha produção recente está em repositórios privados corporativos, 
 
 ---
 
-## Experiência técnica
+## Technical Experience
 
-- Desenvolvimento de aplicações mobile com **React Native**
-- Desenvolvimento web com **React, TypeScript, Vite e Next.js**
-- Backend com **Node.js, Express, NestJS e APIs REST**
-- Integrações com **Firebase, Firestore, FCM, OAuth2 e Stripe**
-- Banco de dados com **PostgreSQL, Prisma ORM e Firebase**
-- Testes com **Jest, React Testing Library e Cypress**
-- Deploy, suporte e configuração de ambientes com **AWS EC2**
-- Revisão de pull requests, correção de bugs e refatoração de código
+- Mobile application development with **React Native**
+- Web development with **React, TypeScript, Vite, and Next.js**
+- Backend development with **Node.js, Express, NestJS, and REST APIs**
+- Integrations with **Firebase, Firestore, FCM, OAuth2, and Stripe**
+- Databases with **PostgreSQL, Prisma ORM, and Firebase**
+- Testing with **Jest, React Testing Library, and Cypress**
+- Deployment, support, and environment setup with **AWS EC2**
+- Pull request reviews, bug fixing, and code refactoring
 
-## Contato
+## Contact
 
 <div>
   <a href="mailto:vitor.diamantino8@gmail.com">
